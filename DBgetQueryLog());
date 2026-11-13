@@ -1,0 +1,68 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#7751
+    [34mall[39m: [
+      [34;4mApp\Models\Category[39;24m {#7703
+        [34mid[39m: [35m1[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:53[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:53[39m[32m"[39m,
+      },
+      [34;4mApp\Models\Category[39;24m {#7754
+        [34mid[39m: [35m2[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+      },
+      [34;4mApp\Models\Category[39;24m {#7750
+        [34mid[39m: [35m3[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+      },
+    ],
+  }
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#7764
+    [34mall[39m: [
+      [34;4mApp\Models\Category[39;24m {#8551
+        [34mid[39m: [35m1[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:53[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:53[39m[32m"[39m,
+        [34mequipment[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8221
+          [34mall[39m: [
+            [34;4mApp\Models\Equipment[39;24m {#8507
+              [34mid[39m: [35m1[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mcategory_id[39m: [35m1[39m,
+            },
+          ],
+        },
+      },
+      [34;4mApp\Models\Category[39;24m {#8495
+        [34mid[39m: [35m2[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mequipment[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8471
+          [34mall[39m: [
+            [34;4mApp\Models\Equipment[39;24m {#7736
+              [34mid[39m: [35m2[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mcategory_id[39m: [35m2[39m,
+            },
+          ],
+        },
+      },
+      [34;4mApp\Models\Category[39;24m {#7735
+        [34mid[39m: [35m3[39m,
+        [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:56:54[39m[32m"[39m,
+        [34mequipment[39m: [34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8235
+          [34mall[39m: [
+            [34;4mApp\Models\Equipment[39;24m {#8493
+              [34mid[39m: [35m3[39m,
+              [34mcreated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mupdated_at[39m: [32m"[39m[32m2026-11-12 23:57:15[39m[32m"[39m,
+              [34mcategory_id[39m: [35m3[39m,
+            },
+          ],
+        },
+      },
+    ],
+  }
