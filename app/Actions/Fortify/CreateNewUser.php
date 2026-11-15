@@ -24,7 +24,7 @@ class CreateNewUser implements CreatesNewUsers
         Validator::make($input, [
             ...$this->profileRules(),
             'password' => $this->passwordRules(),
-            'role' => Rule::in(['customer', 'vendor']),
+            'role' => ['required', Rule::in(['customer', 'vendor'])],
         ])->validate();
 
         $user = User::create([
